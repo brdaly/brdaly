@@ -16,6 +16,8 @@ AI exposure across the wage distribution. Joins Anthropic's March 2026 hybrid ob
 
 One command reproduces every number and figure from the committed public data, and CI re-runs the analysis on every change.
 
+The first release, `V1`, is superseded and should not be cited: its wage input was truncated partway through record 703, which cut the matched sample from 672 occupations to 454. [CORRECTIONS.md](https://github.com/brdaly/ai-wages/blob/main/CORRECTIONS.md) records the full comparison.
+
 ---
 
 ## Governed AI systems
@@ -56,7 +58,7 @@ Next.js · React · TypeScript · Node.js · Cloudflare Workers and D1 · Supaba
 ## Where to start
 
 - **Funders and partners** — [dalyventures.com](https://www.dalyventures.com/) for how governed AI moves from opportunity to adoption, and what a first engagement looks like.
-- **Research and university partners** — [ai-wages](https://github.com/brdaly/ai-wages) is a reproducible descriptive analysis of AI exposure and occupational wages, citable through its [`CITATION.cff`](https://github.com/brdaly/ai-wages/blob/main/CITATION.cff). Useful for framing research questions about exposure, adoption, and their measurement.
+- **Research and university partners** — [ai-wages](https://github.com/brdaly/ai-wages) is a reproducible descriptive analysis of AI exposure and occupational wages, citable through its [`CITATION.cff`](https://github.com/brdaly/ai-wages/blob/main/CITATION.cff), which names the corrected analysis and not `V1`. Useful for framing research questions about exposure, adoption, and their measurement.
 - **Engineers** — [Hot-Wheels-Agent/docs/ARCHITECTURE.md](https://github.com/brdaly/Hot-Wheels-Agent/blob/main/docs/ARCHITECTURE.md) is the clearest statement of the trust boundaries, the rights model, and the architecture decision records behind all of this.
 - **Everyone else** — each repository states its own status, support expectations, and security reporting path in [SUPPORT.md](https://github.com/brdaly/.github/blob/main/SUPPORT.md) and [SECURITY.md](https://github.com/brdaly/.github/blob/main/SECURITY.md).
 
